@@ -31,14 +31,39 @@
 </nav>
 <main>
 <h1>保有計算機</h1>
-<section class="machine"><div class="nophoto"></div><div><h2>H200 サーバー</h2><ul><li>GPU: NVIDIA H200 NVL (141GB) ×4枚 (Hopper Architecture)</li><li>CPU: Intel Xeon Platinum 8592+ (64コア ×2CPU)</li><li>メモリ: 2TB</li></ul></div></section>
-<section class="machine"><img src="images/6d8fa62777251ecb.jpg" alt="" loading="lazy"><div><h2>RTX A6000 サーバー</h2><ul><li>GPU: <a href="https://www.nvidia.com/ja-jp/design-visualization/rtx-a6000/">NVIDIA RTX A6000</a> (48GB) ×10枚 (Ampere Architecture)</li><li>CPU: Intel Xeon Platinum 8358 2.6GHz (32コア ×2CPU)</li><li>メモリ: 2TB</li></ul></div></section>
-<section class="machine"><img src="images/5a1f3a5a28d967bf.jpg" alt="" loading="lazy"><div><h2>A100 サーバー</h2><ul><li>GPU: NVIDIA A100 (80GB) ×8枚 (Ampere Architecture)</li><li>CPU: Intel Xeon Gold 6338 2.0GHz (32コア ×2CPU)</li><li>メモリ: 1TB</li></ul></div></section>
-<section class="machine"><div class="nophoto"></div><div><h2>NVIDIA DGX Spark ×2台</h2><ul><li>GPU: NVIDIA GB10 Grace Blackwell Superchip (Blackwell Architecture)</li><li>CPU: Arm 20コア (Cortex-X925 ×10 + Cortex-A725 ×10)</li><li>メモリ: 128GB (CPU と GPU で共有)</li></ul></div></section>
-<section class="machine"><img src="images/d5ead2687b2a052f.jpg" alt="" loading="lazy"><div><h2>Deep Learning Station</h2><ul><li>GPU: <a href="https://www.nvidia.com/ja-jp/design-visualization/rtx-a6000/">NVIDIA RTX A6000</a> (48GB) ×5枚 (Ampere Architecture)</li><li>CPU: Intel Xeon Gold 6234 3.3GHz (8コア ×2CPU)</li><li>メモリ: 384GB</li></ul></div></section>
-<section class="machine"><img src="images/762c5e478c547f74.jpg" alt="" loading="lazy"><div><h2>Deep Learning BOX II</h2><ul><li>GPU: NVIDIA GeForce RTX 3090 (24GB) ×2枚 (Ampere Architecture)</li><li>CPU: Intel Core i9-10900X 3.7GHz (10コア)</li><li>メモリ: 128GB</li></ul></div></section>
-<section class="machine"><img src="images/d141be16b2313525.jpg" alt="" loading="lazy"><div><h2>Deep Learning BOX II ×2台</h2><ul><li>GPU: NVIDIA GeForce RTX 2080 Ti (11GB) ×4枚 (Turing Architecture)</li><li>CPU: Intel Core i9-9960X (16コア) / i9-9980XE (18コア)</li><li>メモリ: 128GB</li></ul></div></section>
-<section class="machine"><img src="images/cb6830c251c7ffce.jpg" alt="" loading="lazy"><div><h2>その他</h2><ul><li>Tesla V100 (16GB) (Volta Architecture) など</li></ul></div></section>
+<table class="specs">
+<thead><tr><th></th><th>GPU</th><th>CPU</th><th>動作周波数</th><th>コア数</th><th>メモリ</th></tr></thead>
+<tbody>
+<tr><td><a href="#m1">1</a></td><td>H200 ×4</td><td>Xeon Platinum 8592+ ×2</td><td>1.9GHz</td><td class="num">128</td><td class="num">2TB</td></tr>
+<tr><td><a href="#m2">2</a></td><td>RTX A6000 ×10</td><td>Xeon Platinum 8358 ×2</td><td>2.6GHz</td><td class="num">64</td><td class="num">2TB</td></tr>
+<tr><td><a href="#m3">3</a></td><td>A100 ×8</td><td>Xeon Gold 6338 ×2</td><td>2.0GHz</td><td class="num">64</td><td class="num">1TB</td></tr>
+<tr><td><a href="#m4">4</a></td><td>GB10 ×1（2台）</td><td>Cortex-X925 + Cortex-A725</td><td>3.9GHz / 2.8GHz</td><td class="num">20</td><td class="num">128GB</td></tr>
+<tr><td><a href="#m5">5</a></td><td>RTX A6000 ×5</td><td>Xeon Gold 6234 ×2</td><td>3.3GHz</td><td class="num">16</td><td class="num">384GB</td></tr>
+<tr><td><a href="#m6">6</a></td><td>RTX 3090 ×2</td><td>Core i9-10900X</td><td>3.7GHz</td><td class="num">10</td><td class="num">128GB</td></tr>
+<tr><td><a href="#m7">7</a></td><td>RTX 2080 Ti ×4</td><td>Core i9-9960X</td><td>3.1GHz</td><td class="num">16</td><td class="num">128GB</td></tr>
+<tr><td><a href="#m8">8</a></td><td>RTX 2080 Ti ×4</td><td>Core i9-9980XE</td><td>3.0GHz</td><td class="num">18</td><td class="num">128GB</td></tr>
+<tr><td><a href="#m9">9</a></td><td>V100 ×1</td><td>Xeon Silver 4112</td><td>2.6GHz</td><td class="num">4</td><td class="num">48GB</td></tr>
+</tbody>
+</table>
+<h2 id="m1">1. H200 サーバー</h2>
+<ul><li>GPU: NVIDIA H200 NVL (141GB) ×4枚 (Hopper Architecture)</li><li>CPU: Intel Xeon Platinum 8592+ 1.9GHz (64コア ×2CPU)</li><li>メモリ: 2TB</li></ul>
+<h2 id="m2">2. RTX A6000 サーバー</h2>
+<ul><li>GPU: <a href="https://www.nvidia.com/ja-jp/design-visualization/rtx-a6000/">NVIDIA RTX A6000</a> (48GB) ×10枚 (Ampere Architecture)</li><li>CPU: Intel Xeon Platinum 8358 2.6GHz (32コア ×2CPU)</li><li>メモリ: 2TB</li><li>写真: このページの最下部</li></ul>
+<h2 id="m3">3. A100 サーバー</h2>
+<ul><li>GPU: NVIDIA A100 (80GB) ×8枚 (Ampere Architecture)</li><li>CPU: Intel Xeon Gold 6338 2.0GHz (32コア ×2CPU)</li><li>メモリ: 1TB</li></ul>
+<h2 id="m4">4. NVIDIA DGX Spark ×2台</h2>
+<ul><li>GPU: NVIDIA GB10 Grace Blackwell Superchip (Blackwell Architecture)</li><li>CPU: Arm Cortex-X925 3.9GHz ×10コア + Cortex-A725 2.8GHz ×10コア</li><li>メモリ: 128GB (CPU と GPU で共有)</li><li>1台あたりの仕様，同じ構成のものが2台</li></ul>
+<h2 id="m5">5. Deep Learning Station</h2>
+<ul><li>GPU: <a href="https://www.nvidia.com/ja-jp/design-visualization/rtx-a6000/">NVIDIA RTX A6000</a> (48GB) ×5枚 (Ampere Architecture)</li><li>CPU: Intel Xeon Gold 6234 3.3GHz / TurboBoost 4.0GHz (8コア ×2CPU)</li><li>メモリ: 384GB</li></ul>
+<h2 id="m6">6. Deep Learning BOX II</h2>
+<ul><li>GPU: NVIDIA GeForce RTX 3090 (24GB) ×2枚 (Ampere Architecture)</li><li>CPU: Intel Core i9-10900X 3.7GHz (10コア / 20スレッド)</li><li>メモリ: 128GB</li></ul>
+<h2 id="m7">7. Deep Learning BOX II (1)</h2>
+<ul><li>GPU: NVIDIA GeForce RTX 2080 Ti (11GB) ×4枚 (Turing Architecture)</li><li>CPU: Intel Core i9-9960X 3.1GHz (16コア / 32スレッド)</li><li>メモリ: 128GB</li></ul>
+<h2 id="m8">8. Deep Learning BOX II (2)</h2>
+<ul><li>GPU: NVIDIA GeForce RTX 2080 Ti (11GB) ×4枚 (Turing Architecture)</li><li>CPU: Intel Core i9-9980XE 3.0GHz (18コア / 36スレッド)</li><li>メモリ: 128GB</li></ul>
+<h2 id="m9">9. V100 サーバー</h2>
+<ul><li>GPU: NVIDIA Tesla V100 (16GB) ×1枚 (Volta Architecture)</li><li>CPU: Intel Xeon Silver 4112 2.6GHz (4コア / 8スレッド)</li><li>メモリ: 48GB</li></ul>
+<figure class="photo"><img src="images/6d8fa62777251ecb.jpg" alt="RTX A6000 サーバー" loading="lazy"><figcaption>2. RTX A6000 サーバー</figcaption></figure>
 </main>
 </div>
 </body>

@@ -90,12 +90,10 @@ footer p { margin: 0.2em 0; }
   .menu li { margin: 0; }
 }
 
-/* 保有計算機: small photo beside the specs */
-.machine { display: flex; gap: 1.25rem; align-items: flex-start; margin: 1.6em 0; }
-.machine img { flex: none; width: 200px; margin: 0.3em 0 0; }
-.machine .nophoto { flex: none; width: 200px; }
-.machine h2 { margin-top: 0; }
-@media (max-width: 720px) {
-  .machine { flex-direction: column; gap: 0.5rem; }
-  .machine .nophoto { display: none; }
-}
+/* 保有計算機: table and a small photo */
+table.specs td.num { text-align: right; }
+table.specs th { white-space: nowrap; }
+figure.photo { margin: 2em 0 0; }
+figure.photo img { width: 150px; margin: 0; }
+figure.photo figcaption { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 720px) { table.specs { display: block; overflow-x: auto; } }
